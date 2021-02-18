@@ -2,6 +2,11 @@ ref:"https://www.programmersought.com/article/23474882018/"
 
 using Logitech F710 gamepad
 
+# machine setup
+
+install ubiquity robotics version of ubuntu with ros kinetic
+
+
 # installing
 
 ```bash
